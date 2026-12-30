@@ -2,7 +2,7 @@
 
 ## About the Project
 
-NOIRIX.az is a modern movie discovery website designed for Azerbaijani-speaking users.
+NOIRX.az is a modern movie discovery website designed for Azerbaijani-speaking users.
 
 The platform aims to make discovering and choosing movies easier through a user-friendly interface, intuitive navigation, and detailed movie information.
 
@@ -42,7 +42,7 @@ Website design and UX research materials will be presented here.
 
 ## Figma Prototype
 
-[View NOIRIX.az Design][(FIGMA_LINK](https://www.figma.com/design/dgNRyNTTZAL62WWo8OMeKJ/Untitled?node-id=0-1&t=rSmCsMkRLtVQnVET-1))
+[View NOIRX.az Design][(FIGMA_LINK](https://www.figma.com/design/dgNRyNTTZAL62WWo8OMeKJ/Untitled?node-id=0-1&t=rSmCsMkRLtVQnVET-1))
 
 ## Tools & Methods
 
@@ -55,7 +55,7 @@ Website design and UX research materials will be presented here.
 
 ## Project Information
 
-- **Project Name:** NOIRIX.az
+- **Project Name:** NOIRX.az
 - **Project Type:** Website UI/UX Design
 - **Interface Language:** Azerbaijani
 - **Category:** Movie Discovery Platform
@@ -64,7 +64,7 @@ Website design and UX research materials will be presented here.
 
 ## Copyright & Ownership
 
-© 2026 NOIRIX.az. All rights reserved.
+© 2026 NOIRX.az. All rights reserved.
 
 This project, including its UI/UX design, research materials, visual elements, and prototypes, is an original design work by the project author.
 
