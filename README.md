@@ -60,3 +60,12 @@ Website design and UX research materials will be presented here.
 - **Interface Language:** Azerbaijani
 - **Category:** Movie Discovery Platform
 - **Status:** Design Project
+---
+
+## Copyright & Ownership
+
+© 2026 NOIRIX.az. All rights reserved.
+
+This project, including its UI/UX design, research materials, visual elements, and prototypes, is an original design work by the project author.
+
+Unauthorized copying, reproduction, redistribution, or commercial use of this work without the author's permission is prohibited.
