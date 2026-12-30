@@ -1,4 +1,4 @@
-# NOIRIX.az – Movie Discovery Platform
+# NOIRX.az – Movie Discovery Platform
 
 ## About the Project
 
