@@ -59,7 +59,9 @@ This section presents the research and analysis conducted during the design proc
 ### Benchmark Analysis
 [View Benchmark Analysis (PDF)](./benchmark-analysis.pdf)
 
-### Empathy Map
+### User Research: Problems, Hypotheses & Empathy Map
+
+![NOIRX.az User Research](./user-research.png)
 
 ### User Persona
 
