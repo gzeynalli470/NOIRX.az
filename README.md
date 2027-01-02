@@ -39,7 +39,16 @@ The project addresses several challenges in movie discovery:
 ## Design Preview
 
 Website design and UX research materials will be presented here.
+### Hompage
 ![NOIRX.az Homepage](./Desktop%20-%201.png)
+### Other Pages
+![Page 2](./Desktop%20-%202.png)
+![Page 5](./Desktop%20-%205.png)
+![Page 7](./Desktop%20-%207.png)
+![Page 8](./Desktop%20-%208.png)
+![Page 10](./Desktop%20-%2010.png)
+![Page 11](./Desktop%20-%2011.png)
+![Page 15](./Desktop%20-%2015.png)
 ## Figma Prototype
 
 [View NOIRX.az Design][(FIGMA_LINK](https://www.figma.com/design/dgNRyNTTZAL62WWo8OMeKJ/Untitled?node-id=0-1&t=rSmCsMkRLtVQnVET-1))
