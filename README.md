@@ -64,7 +64,7 @@ This section presents the research and analysis conducted during the design proc
 ![NOIRX.az User Research](./user-research.png)
 
 ### User Persona
-
+![NOIRX.az User Persona](./user-persona.png)
 ### Information Architecture
 ## Figma Prototype
 
