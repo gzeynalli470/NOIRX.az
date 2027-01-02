@@ -42,6 +42,7 @@ Website design and UX research materials will be presented here.
 ### Hompage
 ![NOIRX.az Homepage](./Desktop%20-%201.png)
 ### Other Pages
+### Website Page
 ![Page 2](./Desktop%20-%202.png)
 ![Page 5](./Desktop%20-%205.png)
 ![Page 7](./Desktop%20-%207.png)
