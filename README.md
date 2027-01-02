@@ -50,6 +50,19 @@ Website design and UX research materials will be presented here.
 ![Page 10](./Desktop%20-%2010.png)
 ![Page 11](./Desktop%20-%2011.png)
 ![Page 15](./Desktop%20-%2015.png)
+---
+
+## UX Research
+
+This section presents the research and analysis conducted during the design process.
+
+### Benchmark Analysis
+
+### Empathy Map
+
+### User Persona
+
+### Information Architecture
 ## Figma Prototype
 
 [View NOIRX.az Design][(FIGMA_LINK](https://www.figma.com/design/dgNRyNTTZAL62WWo8OMeKJ/Untitled?node-id=0-1&t=rSmCsMkRLtVQnVET-1))
