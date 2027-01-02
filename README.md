@@ -57,6 +57,7 @@ Website design and UX research materials will be presented here.
 This section presents the research and analysis conducted during the design process.
 
 ### Benchmark Analysis
+[View Benchmark Analysis (PDF)](./benchmark-analysis.pdf)
 
 ### Empathy Map
 
